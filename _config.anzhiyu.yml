@@ -1,0 +1,18 @@
+# AnZhiYu 主题覆盖配置（根目录 _config.anzhiyu.yml）
+# 只写需要改的项，其余使用主题默认配置。完整选项见主题文档：
+# https://docs.anheyu.com/
+
+# 导航菜单
+menu:
+  首页: / || fas fa-house
+  归档: /archives/ || fas fa-box-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+
+# 社交链接（先留空，要加时按主题文档格式填写）
+social:
+
+# 页脚备案信息（先留空）
+# icp:
+#   icpnumber:
+#   icpbeian:
