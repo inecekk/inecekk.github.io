@@ -23,6 +23,11 @@ reward:
 # 社交链接（先留空，要加时按主题文档格式填写）
 social:
 
+# 注入自定义样式：液态玻璃覆盖层（source/css/glass.css）
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/glass.css">
+
 # 页脚备案信息（先留空）
 # icp:
 #   icpnumber:
