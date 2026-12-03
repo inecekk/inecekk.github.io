@@ -9,6 +9,17 @@ menu:
   标签: /tags/ || fas fa-tags
   分类: /categories/ || fas fa-folder-open
 
+# 文章打赏（只放自己的支付宝收款码，覆盖主题默认的作者二维码）
+reward:
+  enable: true
+  QR_code:
+    - img: /img/alipay-reward.jpg
+      link:
+      text: 支付宝
+    - img: /img/alipay-reward.jpg
+      link:
+      text: 支付宝
+
 # 社交链接（先留空，要加时按主题文档格式填写）
 social:
 
