@@ -30,9 +30,9 @@ home_top:
       class: green
       icon: anzhiyu-icon-book
 
-# 首页音乐：改为 KOKIA 精选歌单（网易云歌单 67615420）
-# 歌单第一首就是 KOKIA 的《ありがとう・・・》，共 168 首
+# 首页音乐：停用主题自带的网易云歌单，改用 Spotify 播放器（见 inject bottom）
 nav_music:
+  enable: false
   id: 67615420
   server: netease
 
@@ -51,12 +51,13 @@ reward:
 social:
 
 # 注入自定义样式和脚本
+# 液态玻璃保留：glass.css；樱花已去除，不再注入 sakura.js
 inject:
   head:
     - <link rel="stylesheet" href="/css/glass.css">
     - <link rel="stylesheet" href="/css/footer-links.css">
   bottom:
-    - <script src="/js/sakura.js"></script>
+    - <script src="/js/spotify-player.js"></script>
 
 # 文章版权信息：作者 IP 属地（覆盖主题默认的长沙）
 post_copyright:
