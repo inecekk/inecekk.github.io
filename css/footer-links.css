@@ -1,0 +1,38 @@
+/* 页脚友链：横向排列 + 图标 */
+#anzhiyu-footer .footer-group {
+  min-width: 0;
+  width: 100%;
+}
+#anzhiyu-footer .footer-links {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+#anzhiyu-footer .footer-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: none;
+  margin: 8px 0;
+}
+#anzhiyu-footer .footer-item::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+#anzhiyu-footer .footer-item[href="https://www.youtube.com/"]::before {
+  background-image: url("https://www.google.com/s2/favicons?domain=youtube.com&sz=32");
+}
+#anzhiyu-footer .footer-item[href="https://moontvplus.lklk.eu.org/"]::before {
+  background-image: url("https://www.google.com/s2/favicons?domain=moontvplus.lklk.eu.org&sz=32");
+}
+#anzhiyu-footer .footer-item[href="https://www.google.com/"]::before {
+  background-image: url("https://www.google.com/s2/favicons?domain=google.com&sz=32");
+}
+#anzhiyu-footer .footer-item[href="https://www.bilibili.com/"]::before {
+  background-image: url("https://www.google.com/s2/favicons?domain=bilibili.com&sz=32");
+}
