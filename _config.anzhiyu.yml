@@ -9,6 +9,27 @@ menu:
   标签: /tags/ || fas fa-tags
   分类: /categories/ || fas fa-folder-open
 
+# 首页顶部三个分类按钮：大学改为折腾，链接改为折腾分类
+# 其他两项保持主题默认不变
+# 注：折腾分类目前还没有文章，点进去是空页/404，等写了折腾分类的文章就有了
+home_top:
+  category:
+    - name: 前端
+      path: /categories/前端开发/
+      shadow: var(--anzhiyu-shadow-blue)
+      class: blue
+      icon: anzhiyu-icon-dove
+    - name: 折腾
+      path: /categories/折腾/
+      shadow: var(--anzhiyu-shadow-red)
+      class: red
+      icon: anzhiyu-icon-fire
+    - name: 生活
+      path: /categories/生活日常/
+      shadow: var(--anzhiyu-shadow-green)
+      class: green
+      icon: anzhiyu-icon-book
+
 # 文章打赏（只放自己的支付宝收款码，覆盖主题默认的作者二维码）
 reward:
   enable: true
