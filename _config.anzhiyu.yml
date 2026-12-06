@@ -28,6 +28,10 @@ inject:
   head:
     - <link rel="stylesheet" href="/css/glass.css">
 
+# 文章版权信息：作者 IP 属地（覆盖主题默认的长沙）
+post_copyright:
+  location: 汉中
+
 # 页脚备案信息（先留空）
 # icp:
 #   icpnumber:
