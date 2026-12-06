@@ -32,6 +32,23 @@ inject:
 post_copyright:
   location: 汉中
 
+# 页脚友链：显示在网站最下面
+footer:
+  list:
+    enable: true
+    randomFriends: 0
+    project:
+      - title: 友链
+        links:
+          - title: YouTube
+            link: https://www.youtube.com/
+          - title: MoonTV
+            link: https://moontvplus.lklk.eu.org/
+          - title: Google
+            link: https://www.google.com/
+          - title: Bilibili
+            link: https://www.bilibili.com/
+
 # 页脚备案信息（先留空）
 # icp:
 #   icpnumber:
