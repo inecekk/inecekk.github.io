@@ -23,10 +23,13 @@ reward:
 # 社交链接（先留空，要加时按主题文档格式填写）
 social:
 
-# 注入自定义样式：液态玻璃覆盖层（source/css/glass.css）
+# 注入自定义样式和脚本
 inject:
   head:
     - <link rel="stylesheet" href="/css/glass.css">
+    - <link rel="stylesheet" href="/css/footer-links.css">
+  bottom:
+    - <script src="/js/sakura.js"></script>
 
 # 文章版权信息：作者 IP 属地（覆盖主题默认的长沙）
 post_copyright:
