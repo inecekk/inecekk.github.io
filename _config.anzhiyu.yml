@@ -30,6 +30,12 @@ home_top:
       class: green
       icon: anzhiyu-icon-book
 
+# 首页音乐：改为 KOKIA 精选歌单（网易云歌单 67615420）
+# 歌单第一首就是 KOKIA 的《ありがとう・・・》，共 168 首
+nav_music:
+  id: 67615420
+  server: netease
+
 # 文章打赏（只放自己的支付宝收款码，覆盖主题默认的作者二维码）
 reward:
   enable: true
