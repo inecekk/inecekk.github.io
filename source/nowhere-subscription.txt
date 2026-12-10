@@ -2,3 +2,4 @@ nowhere://a674f5b837e866e453960ad7475052b1@god777.kdns.fr:52081?net=tcp&morph=1&
 nowhere://90dc2c9f8169369440737d42420ce50b@tw708.lklk.eu.org:52077?net=tcp&morph=1&grade=core&cipher=aes&sni=maps.google.com#lk-tw708-nowhere-maps-52077
 nowhere://db417b6a8bb6d7a07a031de28f102d02@god777.kdns.fr:52082?net=tcp&morph=1&grade=core&cipher=aes&sni=maps.google.com#lk-us13-relay-maps-52082
 nowhere://3c1c3a6aea8761581a1230e0373ad591@god777.kdns.fr:52083?net=tcp&morph=1&grade=core&cipher=aes&sni=shoutingtoutiao4.10010.com#lk-us13-relay-shouting-52083
+nowhere://f6300f70e5647af462dbc1ff03ada8bb@us13.lklk.eu.org:52079?net=tcp&morph=1&grade=core&cipher=aes&sni=maps.google.com#lk-us13-jetpac-maps-52079
